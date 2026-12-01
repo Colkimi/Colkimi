@@ -1,12 +1,11 @@
 ![waving](https://capsule-render.vercel.app/api?type=waving&height=200&text=colkimi&fontAlign=80&fontAlignY=40&color=gradient)
 
 
-<h1 align="center">
+<p align="center">
   <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=60000&color=F7B93E&center=true&vCenter=true&width=600&lines=%F0%9F%94%A5COLKIMI!" alt="Typing SVG" />
-</a>
-
-</h1>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F7B93E&center=true&vCenter=true&repeat=false&width=600&lines=COLKIMI!" alt="Typing SVG" />
+  </a>
+</p>
 
 <h3 align="center">Ethical hacker</h3>
 
