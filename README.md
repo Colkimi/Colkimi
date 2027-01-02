@@ -7,15 +7,15 @@
   </a>
 </p>
 
-<h3 align="center">{ PENETRATION TESTER }</h3>
+<h3 align="center">{ Software engineer }</h3>
 
 <br/>
 
 <div align="center">
  
- 🔭 I work as a **cybersecurity analyst specialized in offensive security**
+ <!-- 🔭 I work as a **cybersecurity analyst specialized in offensive security**
  
- 🌱 Certified in **nse3, qradar, linux etc**
+ 🌱 Certified in **nse3, qradar, linux etc** -->
  </div>
  
 <div align="center"> 
@@ -24,10 +24,10 @@
   </a>
   <a href="https://linkedin.com/in/colkimi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://colkimi.geniushackers.guru/" target="_blank">
+  <!-- </a> -->
+  <!-- <a href="https://colkimi.geniushackers.guru/" target="_blank">
      <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
+  <!-- </a> -->
 </div>
 
  <hr/>
@@ -47,9 +47,9 @@
   <br />
 
   <!-- Security Tooling & Infrastructure -->
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <!-- <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Metasploit-1C1C1C?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" /> -->
   <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
   <img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
